@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 596 510" width="596" height="510" font-family="Consolas, 'Liberation Mono', 'Courier New', monospace" role="img" aria-label="AI and open source | zxyyydsnb666-ops">
+<title>AI and open source | zxyyydsnb666-ops</title>
+<rect width="100%" height="100%" rx="12" fill="#121820"/>
+<g transform="translate(-455 0)"><text x="482" y="47" fill="#ff995c" font-size="23" font-weight="bold">zxyyydsnb666-ops@github</text>
+<path d="M811.755 41H1022" stroke="#576473" />
+<path d="M576 79H757.9" stroke="#445164" stroke-dasharray="2 7" stroke-width="2"/>
+<text x="482" y="82" fill="#ff995c" font-size="20" >Avatar:</text>
+<text x="1022" y="82" fill="#b8ddff" font-size="20" text-anchor="end">AI remix / 90s office</text>
+<path d="M552 107H782.1" stroke="#445164" stroke-dasharray="2 7" stroke-width="2"/>
+<text x="482" y="110" fill="#ff995c" font-size="20" >Mode:</text>
+<text x="1022" y="110" fill="#b8ddff" font-size="20" text-anchor="end">Reading source code</text>
+<path d="M564 135H818.4" stroke="#445164" stroke-dasharray="2 7" stroke-width="2"/>
+<text x="482" y="138" fill="#ff995c" font-size="20" >Focus:</text>
+<text x="1022" y="138" fill="#b8ddff" font-size="20" text-anchor="end">AI / Open Source</text>
+<path d="M576 163H757.9" stroke="#445164" stroke-dasharray="2 7" stroke-width="2"/>
+<text x="482" y="166" fill="#ff995c" font-size="20" >Status:</text>
+<text x="1022" y="166" fill="#89d9aa" font-size="20" text-anchor="end">Looking for a project</text>
+<text x="482" y="215" fill="#e7edf4" font-size="20" font-weight="bold">Experiment plan</text>
+<path d="M675.5 209H1022" stroke="#576473" />
+<path d="M576 247H770" stroke="#445164" stroke-dasharray="2 7" stroke-width="2"/>
+<text x="482" y="250" fill="#ff995c" font-size="20" >01.Run:</text>
+<text x="1022" y="250" fill="#b8ddff" font-size="20" text-anchor="end">Reproduce a baseline</text>
+<path d="M600 275H806.3" stroke="#445164" stroke-dasharray="2 7" stroke-width="2"/>
+<text x="482" y="278" fill="#ff995c" font-size="20" >02.Trace:</text>
+<text x="1022" y="278" fill="#b8ddff" font-size="20" text-anchor="end">Follow one sample</text>
+<path d="M588 303H770" stroke="#445164" stroke-dasharray="2 7" stroke-width="2"/>
+<text x="482" y="306" fill="#ff995c" font-size="20" >03.Test:</text>
+<text x="1022" y="306" fill="#b8ddff" font-size="20" text-anchor="end">Change one parameter</text>
+<text x="482" y="355" fill="#e7edf4" font-size="20" font-weight="bold">Open source</text>
+<path d="M627.9 349H1022" stroke="#576473" />
+<path d="M588 387H709.5" stroke="#445164" stroke-dasharray="2 7" stroke-width="2"/>
+<text x="482" y="390" fill="#ff995c" font-size="20" >PR goal:</text>
+<text x="1022" y="390" fill="#b8ddff" font-size="20" text-anchor="end">Docs or a regression test</text>
+<path d="M564 415H709.5" stroke="#445164" stroke-dasharray="2 7" stroke-width="2"/>
+<text x="482" y="418" fill="#ff995c" font-size="20" >Ideas:</text>
+<text x="1022" y="418" fill="#b8ddff" font-size="20" text-anchor="end">Suggest a repo via Issues</text>
+<text x="482" y="475" fill="#ff995c" font-size="22" >&gt;</text>
+<text x="509" y="475" fill="#e7edf4" font-size="19" >git switch -c experiment</text>
+<rect x="783" y="459" width="11" height="19" fill="#ff995c"><animate attributeName="opacity" values="1;0;1" calcMode="discrete" keyTimes="0;0.5;1" dur="1.3s" repeatCount="indefinite"/></rect></g>
+</svg>
