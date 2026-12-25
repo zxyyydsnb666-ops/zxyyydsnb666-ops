@@ -2,57 +2,207 @@
 <title>AI and open source | zxyyydsnb666-ops</title>
 <rect width="100%" height="100%" rx="12" fill="#121820"/>
 <defs><linearGradient id="tone" x2="0" y2="1"><stop stop-color="#d2eaff"/><stop offset=".74" stop-color="#edf7ff"/><stop offset="1" stop-color="#63798e"/></linearGradient></defs>
-<g fill="url(#tone)" transform="translate(16 15)" font-family="'Courier New',monospace" font-size="9.4" xml:space="preserve">
-<text x="0" y="9.5" textLength="189.04" lengthAdjust="spacingAndGlyphs" fill="#def1ff" opacity="1">                         %8o=xoo%%</text>
-<text x="0" y="19" textLength="244.64" lengthAdjust="spacingAndGlyphs" fill="#def1ff" opacity="1">                    %8@@%+-+=:..+*88o=-+rrz%</text>
-<text x="0" y="28.5" textLength="266.88" lengthAdjust="spacingAndGlyphs" fill="#def1ff" opacity="1">                  @@@z-..         .  ::.   .+o88</text>
-<text x="0" y="38" textLength="272.44" lengthAdjust="spacingAndGlyphs" fill="#def1ff" opacity="1">                 ++r:. :.:..........:. ....  .=#8</text>
-<text x="0" y="47.5" textLength="283.56" lengthAdjust="spacingAndGlyphs" fill="#def1ff" opacity="1">               %++ :-rr... .:-.......;;.;:.;;:.-+*%</text>
-<text x="0" y="57" textLength="283.56" lengthAdjust="spacingAndGlyphs" fill="#def1ff" opacity="1">              @#= .=x:.---;....  .   .--..   ...  +</text>
-<text x="0" y="66.5" textLength="289.12" lengthAdjust="spacingAndGlyphs" fill="#def1ff" opacity="1">             x.   ;+;  .     ....... ..:..... :;:. +</text>
-<text x="0" y="76" textLength="294.68" lengthAdjust="spacingAndGlyphs" fill="#def1ff" opacity="1">            +.  :---  ............... .-++;;-:.. ...+</text>
-<text x="0" y="85.5" textLength="300.24" lengthAdjust="spacingAndGlyphs" fill="#def1ff" opacity="1">           *+-;=r=;...;.::...........:..  . .---=-;=++</text>
-<text x="0" y="95" textLength="300.24" lengthAdjust="spacingAndGlyphs" fill="#def1ff" opacity="1">          or-.-+=;  :=;=r:...::.... .::..... ...-=.. +</text>
-<text x="0" y="104.5" textLength="305.80" lengthAdjust="spacingAndGlyphs" fill="#def1ff" opacity="1">          +:-;+-.   :+rx.......::....... .;:;:..-;:.  +</text>
-<text x="0" y="114" textLength="305.80" lengthAdjust="spacingAndGlyphs" fill="#def1ff" opacity="1">         z+ .xr;  ..:.;..:;......;+;...=:. ::;..:;....+</text>
-<text x="0" y="123.5" textLength="311.36" lengthAdjust="spacingAndGlyphs" fill="#def1ff" opacity="1">         #+.=++-......   ...::..:=o+.:-;=;...   ..... ++</text>
-<text x="0" y="133" textLength="311.36" lengthAdjust="spacingAndGlyphs" fill="#def1ff" opacity="1">         #+ ...;:::....... .:..-=rox; ..-=-.::.  .....++</text>
-<text x="0" y="142.5" textLength="311.36" lengthAdjust="spacingAndGlyphs" fill="#def1ff" opacity="1">         ++......... ......::.  -=*#; .:;;........... +r</text>
-<text x="0" y="152" textLength="311.36" lengthAdjust="spacingAndGlyphs" fill="#def1ff" opacity="1">          +..    ..........;-.  xz**=.+++=. . ..... . ++</text>
-<text x="0" y="161.5" textLength="305.80" lengthAdjust="spacingAndGlyphs" fill="#def1ff" opacity="1">           +.rxo+..........-=. .=xzo:.::.:=;..:::.   rz</text>
-<text x="0" y="171" textLength="305.80" lengthAdjust="spacingAndGlyphs" fill="#def1ff" opacity="1">           x+      ........    :-=o+..;-.....=x8@@-  x@</text>
-<text x="0" y="180.5" textLength="305.80" lengthAdjust="spacingAndGlyphs" fill="#def1ff" opacity="1">            %+      . ..:==;......x#r:..;+o#*#88@@z =*%</text>
-<text x="0" y="190" textLength="305.80" lengthAdjust="spacingAndGlyphs" fill="#def1ff" opacity="1">              %.    .-:.    ...;..%@@%x=;;=x*%%%%@*.=@%</text>
-<text x="0" y="199.5" textLength="305.80" lengthAdjust="spacingAndGlyphs" fill="#def1ff" opacity="1">               %+   .xr-;-=+-;+x+=#@@%8@8%###%%%%8z+*@8</text>
-<text x="0" y="209" textLength="300.24" lengthAdjust="spacingAndGlyphs" fill="#def1ff" opacity="1">                @+   xoxxr++rz#z+=z@@%#%%%%%%%%%%%*z@@</text>
-<text x="0" y="218.5" textLength="294.68" lengthAdjust="spacingAndGlyphs" fill="#def1ff" opacity="1">                 8+  ;zoz#%%%%#x;=z@@%#***##%%%###8++</text>
-<text x="0" y="228" textLength="294.68" lengthAdjust="spacingAndGlyphs" fill="#def1ff" opacity="1">                   +-.+ro*##%%#r+x*@@@88%%#*##*###@x+</text>
-<text x="0" y="237.5" textLength="294.68" lengthAdjust="spacingAndGlyphs" fill="#def1ff" opacity="1">                     +.r+rxz#%*+--.=x-  *88%####*#@z+</text>
-<text x="0" y="247" textLength="294.68" lengthAdjust="spacingAndGlyphs" fill="#def1ff" opacity="1">                       ++=+xz#z;.   .o8@@@@8%8%###%%o</text>
-<text x="0" y="256.5" textLength="328.04" lengthAdjust="spacingAndGlyphs" fill="#def1ff" opacity="1">                         ++ro**xr+r*@@@%#*zro*###*z8*    +o</text>
-<text x="0" y="266" textLength="361.40" lengthAdjust="spacingAndGlyphs" fill="#def1ff" opacity="1">                          ++rozxxx+:.:..  :rz*##*oo@@      ;%@@;+</text>
-<text x="0" y="275.5" textLength="394.76" lengthAdjust="spacingAndGlyphs" fill="#def1ff" opacity="1">                           +++r+..:=o%%#*z%8##*zor%@@%zx     ;=##r=;. +</text>
-<text x="0" y="285" textLength="417.00" lengthAdjust="spacingAndGlyphs" fill="#def1ff" opacity="1">                            +-++zzx-:...ro*###*r+*888%%#. ..      .=rxxox++</text>
-<text x="0" y="294.5" textLength="439.24" lengthAdjust="spacingAndGlyphs" fill="#def1ff" opacity="1">                             +r++++ro##%@@88%#+ro#%%%#%o  .......           ..+</text>
-<text x="0" y="304" textLength="455.92" lengthAdjust="spacingAndGlyphs" fill="#def1ff" opacity="1">                       +       +oxxo*#%%888%z=r**###%%8o  ..:...:. .:...:..-rr+=:+</text>
-<text x="0" y="313.5" textLength="455.92" lengthAdjust="spacingAndGlyphs" fill="#def1ff" opacity="1">                    +..  .  .;o*r+==-=rxr=;:=z*#**##%@%+  .::..:.  .. .........:..</text>
-<text x="0" y="323" textLength="455.92" lengthAdjust="spacingAndGlyphs" fill="#def1ff" opacity="1">                  ++.   .  .      r+=-:.  .xz*****##8@o.  .:........ ... ... ....:</text>
-<text x="0" y="332.5" textLength="455.92" lengthAdjust="spacingAndGlyphs" fill="#def1ff" opacity="1">                 ++.. ...  .  ..   rxr=-=+zoooz*zz*#8%.  .:...:.... ....... .:....</text>
-<text x="0" y="342" textLength="455.92" lengthAdjust="spacingAndGlyphs" fill="#def1ff" opacity="1">                ++.   ..  ..  ..   .+r=-;;;-+oz*zzz#%+  .:........ .... ....:...:.</text>
-<text x="0" y="351.5" textLength="450.36" lengthAdjust="spacingAndGlyphs" fill="#def1ff" opacity="1">               ++ .  ..  ..  ..  .  .=+=---+xozoooz#x.  ....:....  ..............</text>
-<text x="0" y="361" textLength="455.92" lengthAdjust="spacingAndGlyphs" fill="#def1ff" opacity="1">               +..  ..  ..  .  ..     -=-;-=rxoooo*z-  ...... ..  .. ... ... ... .</text>
-<text x="0" y="370.5" textLength="455.92" lengthAdjust="spacingAndGlyphs" fill="#def1ff" opacity="1">               r . ..  ..  .. ...  .   :-;:;-=++roor: ....::.... ... .. ... ...  :</text>
-<text x="0" y="380" textLength="455.92" lengthAdjust="spacingAndGlyphs" fill="#def1ff" opacity="1">               r ...  ..  .. ... ...     .;;:::;-rr.     ......  .....  ......  ..</text>
-<text x="0" y="389.5" textLength="455.92" lengthAdjust="spacingAndGlyphs" fill="#def1ff" opacity="1">              +r ...  .  ..  ..  ....:..::;oor=+=-          ..  .....  ..  ..  ...</text>
-<text x="0" y="399" textLength="455.92" lengthAdjust="spacingAndGlyphs" fill="#849bb1" opacity="0.90">              ++ ..  .. ..  ..  ..  .   :;xo8%r . . .  ..  .. ... ... ..  ..  ....</text>
-<text x="0" y="408.5" textLength="455.92" lengthAdjust="spacingAndGlyphs" fill="#849bb1" opacity="0.80">              ++ . ... ...  .  ..  ..  .  :8@x     .  ..  ...... ... ... .:. .....</text>
-<text x="0" y="418" textLength="455.92" lengthAdjust="spacingAndGlyphs" fill="#849bb1" opacity="0.70">               r.  ..  .. ..  ..  ..   .   =z    ..  ... ......  ..  .. ... .. ...</text>
-<text x="0" y="427.5" textLength="455.92" lengthAdjust="spacingAndGlyphs" fill="#849bb1" opacity="0.60">               r  ...... ... ... ..  .  z#-  .   .. ... ....... ..  ..  ..  . ....</text>
-<text x="0" y="437" textLength="450.36" lengthAdjust="spacingAndGlyphs" fill="#849bb1" opacity="0.50">               ++ .  ..  ..  .. ... ..  .:. ..  ..  .. ... ... ... ..  ... .. ...</text>
-<text x="0" y="446.5" textLength="455.92" lengthAdjust="spacingAndGlyphs" fill="#849bb1" opacity="0.40">                r .  .  .. ... ...  ..  .   .  ..  .. ... ... ......  .. ..  ... .</text>
-<text x="0" y="456" textLength="455.92" lengthAdjust="spacingAndGlyphs" fill="#849bb1" opacity="0.30">                r  ..  ..  ..  .. ..  ..  ... ... ..  .. ... ... ..  ..  ..  .  ..</text>
-<text x="0" y="465.5" textLength="455.92" lengthAdjust="spacingAndGlyphs" fill="#849bb1" opacity="0.20">                r+ ..  .. ..  ..  ..  ..   .   . ..  .. ... ... ... ..  ... ..  ..</text>
-<text x="0" y="475" textLength="450.36" lengthAdjust="spacingAndGlyphs" fill="#849bb1" opacity="0.10">                 rr. ... .. ...  .....   .=@8.  ..  ..  .. ... ... ... ... ..  ..</text></g><path d="M44 61V40H65M388 40H409V61M44 426V447H65M409 426V447H388" stroke="#3e5265" fill="none" stroke-width="2"/><path d="M102 118H144" stroke="#ff995c" stroke-width="2"/>
+<g fill="url(#tone)" transform="translate(16 15)" font-family="'Courier New',monospace" font-size="9.4" xml:space="preserve"><g font-weight="bold" font-size="10.2"><text x="149" y="9.5" fill="#809cb2" opacity="1">=</text>
+<text x="144 154 160 165" y="9.5" fill="#a3c2d7" opacity="1">oxoo</text>
+<text x="133 170 176" y="9.5" fill="#c9e6ff" opacity="1">%%%</text>
+<text x="138" y="9.5" fill="#ffffff" opacity="1">8</text>
+<text x="154 160 165" y="19" fill="#536878" opacity="1">:..</text>
+<text x="133 138 144 149 170 197 202 207" y="19" fill="#809cb2" opacity="1">+-+=+=-+</text>
+<text x="192 213 218 223" y="19" fill="#a3c2d7" opacity="1">orrz</text>
+<text x="106 128 176 229" y="19" fill="#c9e6ff" opacity="1">%%*%</text>
+<text x="112 117 122 181 186" y="19" fill="#ffffff" opacity="1">8@@88</text>
+<text x="122 128 181 197 202 207 229" y="28.5" fill="#536878" opacity="1">...::..</text>
+<text x="117 234" y="28.5" fill="#809cb2" opacity="1">-+</text>
+<text x="112 239" y="28.5" fill="#a3c2d7" opacity="1">zo</text>
+<text x="96 101 106 245 250" y="28.5" fill="#ffffff" opacity="1">@@@88</text>
+<text x="106 112 122 128 133 138 144 149 154 160 165 170 176 181 186 192 197 207 213 218 223 239" y="38" fill="#536878" opacity="1">:.:.:..........:......</text>
+<text x="90 96 245" y="38" fill="#809cb2" opacity="1">++=</text>
+<text x="101" y="38" fill="#a3c2d7" opacity="1">r</text>
+<text x="250" y="38" fill="#c9e6ff" opacity="1">#</text>
+<text x="255" y="38" fill="#ffffff" opacity="1">8</text>
+<text x="101 122 128 133 144 149 160 165 170 176 181 186 192 207 218 223 239 245" y="47.5" fill="#536878" opacity="1">:....:........:.:.</text>
+<text x="85 90 106 154 197 202 213 229 234 250 255" y="47.5" fill="#809cb2" opacity="1">++--;;;;;-+</text>
+<text x="112 117" y="47.5" fill="#a3c2d7" opacity="1">rr</text>
+<text x="80 261 266" y="47.5" fill="#c9e6ff" opacity="1">%*%</text>
+<text x="96 112 117 144 149 154 160 176 197 213 218 239 245 250" y="57" fill="#536878" opacity="1">.:............</text>
+<text x="85 101 122 128 133 138 202 207 266" y="57" fill="#809cb2" opacity="1">==---;--+</text>
+<text x="106" y="57" fill="#a3c2d7" opacity="1">x</text>
+<text x="80" y="57" fill="#c9e6ff" opacity="1">#</text>
+<text x="74" y="57" fill="#ffffff" opacity="1">@</text>
+<text x="74 122 154 160 165 170 176 181 186 197 202 207 213 218 223 229 234 245 255 261" y="66.5" fill="#536878" opacity="1">...........:.....::.</text>
+<text x="96 101 106 250 271" y="66.5" fill="#809cb2" opacity="1">;+;;+</text>
+<text x="69" y="66.5" fill="#a3c2d7" opacity="1">x</text>
+<text x="69 85 117 122 128 133 138 144 149 154 160 165 170 176 181 186 192 202 239 245 250 261 266 271" y="76" fill="#536878" opacity="1">.:................:.....</text>
+<text x="64 90 96 101 207 213 218 223 229 234 277" y="76" fill="#809cb2" opacity="1">+----++;;-+</text>
+<text x="101 106 112 122 128 133 138 144 149 154 160 165 170 176 181 186 192 197 202 207 223 234" y="85.5" fill="#536878" opacity="1">....::...........:....</text>
+<text x="64 69 74 80 90 96 117 239 245 250 255 261 266 271 277 282" y="85.5" fill="#809cb2" opacity="1">+-;==;;---=-;=++</text>
+<text x="85" y="85.5" fill="#a3c2d7" opacity="1">r</text>
+<text x="59" y="85.5" fill="#c9e6ff" opacity="1">*</text>
+<text x="69 106 133 138 144 149 154 160 165 170 176 181 192 197 202 207 213 218 223 229 239 245 250 266 271" y="95" fill="#536878" opacity="1">.::...::.....::..........</text>
+<text x="64 74 80 85 90 112 117 122 255 261 282" y="95" fill="#809cb2" opacity="1">--+=;=;=-=+</text>
+<text x="53 59 128" y="95" fill="#a3c2d7" opacity="1">orr</text>
+<text x="59 85 106 128 133 138 144 149 154 160 165 170 176 181 186 192 197 202 207 218 229 239 245 250 266 271" y="104.5" fill="#536878" opacity="1">:.:.......::........::..:.</text>
+<text x="53 64 69 74 80 112 223 234 255 261 287" y="104.5" fill="#809cb2" opacity="1">+-;+-+;;-;+</text>
+<text x="117 122" y="104.5" fill="#a3c2d7" opacity="1">rx</text>
+<text x="64 96 101 106 112 122 128 133 144 149 154 160 165 170 192 197 202 213 218 229 234 245 250 255 266 271 277 282" y="114" fill="#536878" opacity="1">...:...:.........:.::..:....</text>
+<text x="53 80 117 138 176 181 186 207 239 261 287" y="114" fill="#809cb2" opacity="1">+;;;;+;=;;+</text>
+<text x="48 69 74" y="114" fill="#a3c2d7" opacity="1">zxr</text>
+<text x="59 85 90 96 101 106 112 133 138 144 149 154 160 165 170 192 197 223 229 234 255 261 266 271 277" y="123.5" fill="#536878" opacity="1">..........::..:.:........</text>
+<text x="53 64 69 74 80 176 186 202 207 213 218 287 293" y="123.5" fill="#809cb2" opacity="1">+=++-=+-;=;++</text>
+<text x="181" y="123.5" fill="#a3c2d7" opacity="1">o</text>
+<text x="48" y="123.5" fill="#c9e6ff" opacity="1">#</text>
+<text x="64 69 74 85 90 96 101 106 112 117 122 128 133 144 149 154 160 202 207 229 234 239 245 261 266 271 277 282" y="133" fill="#536878" opacity="1">...:::........:.....::......</text>
+<text x="53 80 165 170 192 213 218 223 287 293" y="133" fill="#809cb2" opacity="1">+;-=;-=-++</text>
+<text x="176 181 186" y="133" fill="#a3c2d7" opacity="1">rox</text>
+<text x="48" y="133" fill="#c9e6ff" opacity="1">#</text>
+<text x="59 64 69 74 80 85 90 96 101 112 117 122 128 133 138 144 149 154 202 207 223 229 234 239 245 250 255 261 266 271 277" y="142.5" fill="#536878" opacity="1">...............::..:...........</text>
+<text x="48 53 170 176 192 213 218 287" y="142.5" fill="#809cb2" opacity="1">++-=;;;+</text>
+<text x="293" y="142.5" fill="#a3c2d7" opacity="1">r</text>
+<text x="181 186" y="142.5" fill="#c9e6ff" opacity="1">*#</text>
+<text x="59 64 90 96 101 106 112 117 122 128 133 138 154 197 223 234 245 250 255 261 266 277" y="152" fill="#536878" opacity="1">......................</text>
+<text x="53 144 149 192 202 207 213 218 287 293" y="152" fill="#809cb2" opacity="1">+;-=+++=++</text>
+<text x="170 176" y="152" fill="#a3c2d7" opacity="1">xz</text>
+<text x="181 186" y="152" fill="#c9e6ff" opacity="1">**</text>
+<text x="64 90 96 101 106 112 117 122 128 133 138 154 165 192 197 202 207 213 218 234 239 245 250 255 261" y="161.5" fill="#536878" opacity="1">.............:.::.:..:::.</text>
+<text x="59 85 144 149 170 223 229" y="161.5" fill="#809cb2" opacity="1">++-===;</text>
+<text x="69 74 80 176 181 186 282 287" y="161.5" fill="#a3c2d7" opacity="1">rxoxzorz</text>
+<text x="101 106 112 117 122 128 133 138 165 192 197 213 218 223 229 234" y="171" fill="#536878" opacity="1">........:.......</text>
+<text x="64 170 176 186 202 207 239 266" y="171" fill="#809cb2" opacity="1">+-=+;-=-</text>
+<text x="59 181 245 282" y="171" fill="#a3c2d7" opacity="1">xoxx</text>
+<text x="250 255 261 287" y="171" fill="#ffffff" opacity="1">8@@@</text>
+<text x="106 117 122 128 149 154 160 165 170 176 197 202 207" y="180.5" fill="#536878" opacity="1">...:......:..</text>
+<text x="69 133 138 144 213 218 277" y="180.5" fill="#809cb2" opacity="1">+==;;+=</text>
+<text x="181 192 223 266" y="180.5" fill="#a3c2d7" opacity="1">xroz</text>
+<text x="64 186 229 234 239 282 287" y="180.5" fill="#c9e6ff" opacity="1">%##*#*%</text>
+<text x="245 250 255 261" y="180.5" fill="#ffffff" opacity="1">88@@</text>
+<text x="80 106 117 122 149 154 160 170 176 271" y="190" fill="#536878" opacity="1">..:.......</text>
+<text x="112 165 207 213 218 223 277" y="190" fill="#809cb2" opacity="1">-;=;;==</text>
+<text x="202 229" y="190" fill="#a3c2d7" opacity="1">xx</text>
+<text x="74 181 197 234 239 245 250 255 266 287" y="190" fill="#c9e6ff" opacity="1">%%%*%%%%*%</text>
+<text x="186 192 261 282" y="190" fill="#ffffff" opacity="1">@@@@</text>
+<text x="106" y="199.5" fill="#536878" opacity="1">.</text>
+<text x="85 122 128 133 138 144 149 154 160 170 176 271" y="199.5" fill="#809cb2" opacity="1">+-;-=+-;++=+</text>
+<text x="112 117 165 266" y="199.5" fill="#a3c2d7" opacity="1">xrxz</text>
+<text x="80 181 197 218 223 229 234 239 245 250 255 277" y="199.5" fill="#c9e6ff" opacity="1">%#%%###%%%%*</text>
+<text x="186 192 202 207 213 261 282 287" y="199.5" fill="#ffffff" opacity="1">@@8@88@8</text>
+<text x="90 138 144 170 176" y="209" fill="#809cb2" opacity="1">++++=</text>
+<text x="112 117 122 128 133 149 154 165 181 271" y="209" fill="#a3c2d7" opacity="1">xoxxrrzzzz</text>
+<text x="160 197 202 207 213 218 223 229 234 239 245 250 255 261 266" y="209" fill="#c9e6ff" opacity="1">#%#%%%%%%%%%%%*</text>
+<text x="85 186 192 277 282" y="209" fill="#ffffff" opacity="1">@@@@@</text>
+<text x="96 112 170 176 271 277" y="218.5" fill="#809cb2" opacity="1">+;;=++</text>
+<text x="117 122 128 165 181" y="218.5" fill="#a3c2d7" opacity="1">zozxz</text>
+<text x="133 138 144 149 154 160 197 202 207 213 218 223 229 234 239 245 250 255 261" y="218.5" fill="#c9e6ff" opacity="1">#%%%%#%#***##%%%###</text>
+<text x="90 186 192 266" y="218.5" fill="#ffffff" opacity="1">8@@8</text>
+<text x="112" y="228" fill="#536878" opacity="1">.</text>
+<text x="101 106 117 170 277" y="228" fill="#809cb2" opacity="1">+-+++</text>
+<text x="122 128 165 176 271" y="228" fill="#a3c2d7" opacity="1">rorxx</text>
+<text x="133 138 144 149 154 160 181 213 218 223 229 234 239 245 250 255 261" y="228" fill="#c9e6ff" opacity="1">*##%%#*%%#*##*###</text>
+<text x="186 192 197 202 207 266" y="228" fill="#ffffff" opacity="1">@@@88@</text>
+<text x="117 181" y="237.5" fill="#536878" opacity="1">..</text>
+<text x="112 128 165 170 176 186 197 277" y="237.5" fill="#809cb2" opacity="1">+++--=-+</text>
+<text x="122 133 138 144 192 271" y="237.5" fill="#a3c2d7" opacity="1">rrxzxz</text>
+<text x="149 154 160 213 229 234 239 245 250 255 261" y="237.5" fill="#c9e6ff" opacity="1">#%**%####*#</text>
+<text x="218 223 266" y="237.5" fill="#ffffff" opacity="1">88@</text>
+<text x="170 192" y="247" fill="#536878" opacity="1">..</text>
+<text x="122 128 133 138 165" y="247" fill="#809cb2" opacity="1">++=+;</text>
+<text x="144 149 160 197 277" y="247" fill="#a3c2d7" opacity="1">xzzoo</text>
+<text x="154 234 245 250 255 261 266 271" y="247" fill="#c9e6ff" opacity="1">#%%###%%</text>
+<text x="202 207 213 218 223 229 239" y="247" fill="#ffffff" opacity="1">8@@@@88</text>
+<text x="133 138 176 303" y="256.5" fill="#809cb2" opacity="1">++++</text>
+<text x="144 149 165 170 181 223 229 234 266 309" y="256.5" fill="#a3c2d7" opacity="1">roxrrzrozo</text>
+<text x="154 160 186 207 213 218 239 245 250 255 261 277" y="256.5" fill="#c9e6ff" opacity="1">***%#**###**</text>
+<text x="192 197 202 271" y="256.5" fill="#ffffff" opacity="1">@@@8</text>
+<text x="186 192 197 202 207 223" y="266" fill="#536878" opacity="1">:.:..:</text>
+<text x="138 144 181 314 335 340" y="266" fill="#809cb2" opacity="1">+++;;+</text>
+<text x="149 154 160 165 170 176 229 234 261 266" y="266" fill="#a3c2d7" opacity="1">rozxxxrzoo</text>
+<text x="239 245 250 255 319" y="266" fill="#c9e6ff" opacity="1">*##*%</text>
+<text x="271 277 325 330" y="266" fill="#ffffff" opacity="1">@@@@</text>
+<text x="170 176 181 362" y="275.5" fill="#536878" opacity="1">..:.</text>
+<text x="144 149 154 165 186 325 330 351 356 372" y="275.5" fill="#809cb2" opacity="1">++++=;==;+</text>
+<text x="160 192 218 250 255 261 287 293 346" y="275.5" fill="#a3c2d7" opacity="1">rozzorzxr</text>
+<text x="197 202 207 213 223 234 239 245 266 282 335 340" y="275.5" fill="#c9e6ff" opacity="1">%%#*%##*%%##</text>
+<text x="229 271 277" y="275.5" fill="#ffffff" opacity="1">8@@</text>
+<text x="192 197 202 207 298 309 314 351" y="285" fill="#536878" opacity="1">:.......</text>
+<text x="149 154 160 165 186 255 356 388 394" y="285" fill="#809cb2" opacity="1">+-++-+=++</text>
+<text x="170 176 181 213 218 250 362 367 372 378 383" y="285" fill="#a3c2d7" opacity="1">zzxrorrxxox</text>
+<text x="223 229 234 239 245 261 282 287 293" y="285" fill="#c9e6ff" opacity="1">*###**%%#</text>
+<text x="266 271 277" y="285" fill="#ffffff" opacity="1">888</text>
+<text x="309 314 319 325 330 335 340 404 410" y="294.5" fill="#536878" opacity="1">.........</text>
+<text x="154 165 170 176 181 245 415" y="294.5" fill="#809cb2" opacity="1">+++++++</text>
+<text x="160 186 192 250 255 293" y="294.5" fill="#a3c2d7" opacity="1">rroroo</text>
+<text x="197 202 207 234 239 261 266 271 277 282 287" y="294.5" fill="#c9e6ff" opacity="1">##%%##%%%#%</text>
+<text x="213 218 223 229" y="294.5" fill="#ffffff" opacity="1">@@88</text>
+<text x="309 314 319 325 330 335 340 346 356 362 367 372 378 383 388 394 426" y="304" fill="#536878" opacity="1">..:...:..:...:..:</text>
+<text x="122 165 239 399 415 420 431" y="304" fill="#809cb2" opacity="1">++=-+=+</text>
+<text x="170 176 181 186 234 245 293 404 410" y="304" fill="#a3c2d7" opacity="1">oxxozrorr</text>
+<text x="192 197 202 207 229 250 255 261 266 271 277 282" y="304" fill="#c9e6ff" opacity="1">*#%%%**###%%</text>
+<text x="213 218 223 287" y="304" fill="#ffffff" opacity="1">8888</text>
+<text x="112 117 133 149 229 309 314 319 325 330 335 340 356 362 372 378 383 388 394 399 404 410 415 420 426 431" y="313.5" fill="#536878" opacity="1">....:.::..:............:..</text>
+<text x="106 154 176 181 186 192 197 218 223 234 293" y="313.5" fill="#809cb2" opacity="1">+;+==-==;=+</text>
+<text x="160 170 202 207 213 239" y="313.5" fill="#a3c2d7" opacity="1">orrxrz</text>
+<text x="165 245 250 255 261 266 271 277 287" y="313.5" fill="#c9e6ff" opacity="1">**#**##%%</text>
+<text x="282" y="313.5" fill="#ffffff" opacity="1">@</text>
+<text x="106 128 144 202 207 223 293 309 314 319 325 330 335 340 346 351 356 367 372 378 388 394 399 410 415 420 426 431" y="323" fill="#536878" opacity="1">...:....:..................:</text>
+<text x="96 101 186 192 197" y="323" fill="#809cb2" opacity="1">+++=-</text>
+<text x="181 229 234 287" y="323" fill="#a3c2d7" opacity="1">rxzo</text>
+<text x="239 245 250 255 261 266 271" y="323" fill="#c9e6ff" opacity="1">*****##</text>
+<text x="277 282" y="323" fill="#ffffff" opacity="1">8@</text>
+<text x="101 106 117 122 128 144 160 165 287 303 309 314 319 325 330 335 340 346 351 362 367 372 378 383 388 394 404 410 415 420 426 431" y="332.5" fill="#536878" opacity="1">..........:...:............:....</text>
+<text x="90 96 202 207 213 218" y="332.5" fill="#809cb2" opacity="1">++=-=+</text>
+<text x="186 192 197 223 229 234 239 245 255 261" y="332.5" fill="#a3c2d7" opacity="1">rxrzooozzz</text>
+<text x="250 266 271 282" y="332.5" fill="#c9e6ff" opacity="1">**#%</text>
+<text x="277" y="332.5" fill="#ffffff" opacity="1">8</text>
+<text x="96 117 122 138 144 160 165 186 298 303 309 314 319 325 330 335 340 346 356 362 367 372 383 388 394 399 404 410 415 420 426 431" y="342" fill="#536878" opacity="1">.........:................:...:.</text>
+<text x="85 90 192 202 207 213 218 223 229 234 282" y="342" fill="#809cb2" opacity="1">+++=-;;;-++</text>
+<text x="197 239 245 255 261 266" y="342" fill="#a3c2d7" opacity="1">rozzzz</text>
+<text x="250 271 277" y="342" fill="#c9e6ff" opacity="1">*#%</text>
+<text x="96 112 117 133 138 154 160 176 192 282 298 303 309 314 319 325 330 335 340 356 362 367 372 378 383 388 394 399 404 410 415 420 426" y="351.5" fill="#536878" opacity="1">..............:..................</text>
+<text x="80 85 197 202 207 213 218 223 229" y="351.5" fill="#809cb2" opacity="1">++=+=---+</text>
+<text x="234 239 245 250 255 261 266 277" y="351.5" fill="#a3c2d7" opacity="1">xozooozx</text>
+<text x="271" y="351.5" fill="#c9e6ff" opacity="1">#</text>
+<text x="85 90 106 112 128 133 149 165 170 293 298 303 309 314 319 330 335 351 356 367 372 378 388 394 399 410 415 420 431" y="361" fill="#536878" opacity="1">.............................</text>
+<text x="80 202 207 213 218 223 229 277" y="361" fill="#809cb2" opacity="1">+-=-;-=-</text>
+<text x="234 239 245 250 255 261 271" y="361" fill="#a3c2d7" opacity="1">rxooooz</text>
+<text x="266" y="361" fill="#c9e6ff" opacity="1">*</text>
+<text x="90 101 106 122 128 144 149 160 165 170 186 207 223 277 287 293 298 303 309 314 319 325 330 335 346 351 356 367 372 383 388 394 404 410 415 431" y="370.5" fill="#536878" opacity="1">...........:::....::...............:</text>
+<text x="213 218 229 234 239 245 250" y="370.5" fill="#809cb2" opacity="1">-;;-=++</text>
+<text x="80 255 261 266 271" y="370.5" fill="#a3c2d7" opacity="1">rroor</text>
+<text x="90 96 101 117 122 138 144 154 160 165 176 181 186 218 234 239 245 271 303 309 314 319 325 330 346 351 356 362 367 383 388 394 399 404 410 426 431" y="380" fill="#536878" opacity="1">..............:::....................</text>
+<text x="223 229 250 255" y="380" fill="#809cb2" opacity="1">;;;-</text>
+<text x="80 261 266" y="380" fill="#a3c2d7" opacity="1">rrr</text>
+<text x="90 96 101 117 133 138 154 160 176 181 186 192 197 202 207 213 218 319 325 340 346 351 356 362 378 383 399 404 420 426 431" y="389.5" fill="#536878" opacity="1">............:..::..............</text>
+<text x="74 223 245 250 255 261" y="389.5" fill="#809cb2" opacity="1">+;=+=-</text>
+<text x="80 229 234 239" y="389.5" fill="#a3c2d7" opacity="1">roor</text>
+<text x="90 96 112 117 128 133 149 154 170 176 192 213 255 266 277 293 298 314 319 330 335 340 351 356 362 372 378 394 399 415 420 426 431" y="399" fill="#536878" opacity="0.9">...........:.....................</text>
+<text x="74 80 218" y="399" fill="#809cb2" opacity="0.9">++;</text>
+<text x="223 229 245" y="399" fill="#a3c2d7" opacity="0.9">xor</text>
+<text x="239" y="399" fill="#c9e6ff" opacity="0.9">%</text>
+<text x="234" y="399" fill="#ffffff" opacity="0.9">8</text>
+<text x="90 101 106 112 122 128 133 149 165 170 186 192 207 223 271 287 293 309 314 319 325 330 335 346 351 356 367 372 378 388 394 399 410 415 420 426 431" y="408.5" fill="#536878" opacity="0.8">.............:................:......</text>
+<text x="74 80" y="408.5" fill="#809cb2" opacity="0.8">++</text>
+<text x="239" y="408.5" fill="#a3c2d7" opacity="0.8">x</text>
+<text x="229 234" y="408.5" fill="#ffffff" opacity="0.8">8@</text>
+<text x="85 101 106 122 128 138 144 160 165 181 186 207 261 266 282 287 293 303 309 314 319 325 330 346 351 367 372 383 388 394 404 410 420 426 431" y="418" fill="#536878" opacity="0.7">...................................</text>
+<text x="229" y="418" fill="#809cb2" opacity="0.7">=</text>
+<text x="80 234" y="418" fill="#a3c2d7" opacity="0.7">rz</text>
+<text x="96 101 106 112 117 122 133 138 144 154 160 165 176 181 197 239 261 266 277 282 287 298 303 309 314 319 325 330 340 346 362 367 383 388 404 415 420 426 431" y="427.5" fill="#536878" opacity="0.6">.......................................</text>
+<text x="223" y="427.5" fill="#809cb2" opacity="0.6">-</text>
+<text x="80 213" y="427.5" fill="#a3c2d7" opacity="0.6">rz</text>
+<text x="218" y="427.5" fill="#c9e6ff" opacity="0.6">#</text>
+<text x="96 112 117 133 138 154 160 170 176 181 192 197 213 218 223 234 239 255 261 277 282 293 298 303 314 319 325 335 340 346 356 362 378 383 388 399 404 415 420 426" y="437" fill="#536878" opacity="0.5">.............:..........................</text>
+<text x="80 85" y="437" fill="#809cb2" opacity="0.5">++</text>
+<text x="96 112 128 133 144 149 154 165 170 176 192 197 213 234 250 255 271 277 287 293 298 309 314 319 330 335 340 346 351 356 372 378 388 394 410 415 420 431" y="446.5" fill="#536878" opacity="0.4">......................................</text>
+<text x="85" y="446.5" fill="#a3c2d7" opacity="0.4">r</text>
+<text x="101 106 122 128 144 149 165 170 181 186 202 207 223 229 234 245 250 255 266 271 287 293 303 309 314 325 330 335 346 351 367 372 388 394 410 426 431" y="456" fill="#536878" opacity="0.3">.....................................</text>
+<text x="85" y="456" fill="#a3c2d7" opacity="0.3">r</text>
+<text x="101 106 122 128 138 144 160 165 181 186 202 207 229 250 261 266 282 287 298 303 309 319 325 330 340 346 351 362 367 383 388 394 404 410 426 431" y="465.5" fill="#536878" opacity="0.2">....................................</text>
+<text x="90" y="465.5" fill="#809cb2" opacity="0.2">+</text>
+<text x="85" y="465.5" fill="#a3c2d7" opacity="0.2">r</text>
+<text x="101 112 117 122 133 138 149 154 160 176 181 186 192 197 218 239 255 261 277 282 298 303 314 319 325 335 340 346 356 362 367 378 383 388 399 404 420 426" y="475" fill="#536878" opacity="0.1">......................................</text>
+<text x="223" y="475" fill="#809cb2" opacity="0.1">=</text>
+<text x="90 96" y="475" fill="#a3c2d7" opacity="0.1">rr</text>
+<text x="229 234" y="475" fill="#ffffff" opacity="0.1">@8</text>
+</g></g><path d="M44 61V40H65M388 40H409V61M44 426V447H65M409 426V447H388" stroke="#3e5265" fill="none" stroke-width="2"/><path d="M102 118H144" stroke="#ff995c" stroke-width="2"/>
 <path d="M121 121H136" stroke="#b8ddff" stroke-width="2"/>
 <path d="M308 92H340" stroke="#b8ddff" stroke-width="2"/>
 <path d="M316 95H328" stroke="#ff995c" stroke-width="2"/>
